@@ -1,0 +1,6 @@
+.env
+config/
+*.ppd
+*.key
+*.crt
+*.pem
